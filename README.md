@@ -4,6 +4,8 @@ A focus timer that shows when you concentrate best and for how long. Tap a butto
 
 It runs in the browser, works offline and can be installed on a phone. There is no account and no server: everything stays on your device.
 
+**[Open the app](https://zeynepselinbuyruk.github.io/Focus-Flow/)** or [look around with sample data](https://zeynepselinbuyruk.github.io/Focus-Flow/?demo#/insights).
+
 | Focus | Insights | Patterns |
 | --- | --- | --- |
 | <img src="docs/images/focus.png" width="250" alt="A running session: a ring that fills up, with a notch at each distraction"> | <img src="docs/images/insights.png" width="250" alt="The suggested session length, totals and focus time per day"> | <img src="docs/images/patterns.png" width="250" alt="A map of focus time by weekday and hour, and the average rating by time of day"> |
@@ -19,7 +21,7 @@ The sessions in the pictures are sample data.
 - A suggested session length based on your own sessions
 - Editing, deleting, backup and restore
 - Light and dark mode
-- A demo with sample data: add `?demo` to the address
+- A demo with sample data
 
 ## How it works
 
